@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated data and model artifacts
+data/synthetic_transactions.csv
+artifacts/*.joblib
+artifacts/metrics.json
